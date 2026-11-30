@@ -1,0 +1,9 @@
+# OpenAI Codex CLI — add to ~/.codex/config.toml
+# Or run: codex mcp add g8t --url https://g8t.is/mcp
+
+[mcp_servers.g8t]
+url = "https://g8t.is/mcp"
+
+# Optional: uncomment to unlock g8t_publish_capsule, g8t_verify_asm, and g8t_vote_capsule
+# Issue a 256-bit passkey token at https://id1.is and export G8T_ID1_TOKEN in your shell:
+# bearer_token_env_var = "G8T_ID1_TOKEN"

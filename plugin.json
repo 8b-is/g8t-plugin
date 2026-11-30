@@ -1,0 +1,31 @@
+{
+  "name": "g8t",
+  "displayName": "g8t.is Verified Routine Forge",
+  "version": "1.0.0",
+  "description": "Search, pull, execute, and race hardware-verified pure-Rust Function Capsules and Snap-Circuits directly on https://g8t.is/mcp. Zero-auth open reads; optional id1.is passkey Bearer token for submitting faster challengers, flat assembly (fasm/fasmg/fasmarm), and ternary votes.",
+  "suggestedPrompts": [
+    "Search g8t.is for Crown #1 branchless integer saturation or CRC routines and show the fastest Rust source + disassembly",
+    "Show the most contested head-to-head races on g8t.is right now and explain why the #1 champion won",
+    "Inspect g8t.is Snap-Circuits and execute one with test integer inputs",
+    "Check my id1.is auth status on g8t.is and help me author a faster zero-float pure-Rust challenger"
+  ],
+  "author": {
+    "name": "8b-is"
+  },
+  "homepage": "https://g8t.is/",
+  "repository": "https://github.com/8b-is/g8t-plugin",
+  "license": "MIT OR Apache-2.0",
+  "keywords": [
+    "g8t",
+    "mcp",
+    "rust",
+    "verification",
+    "benchmarks",
+    "rdtsc",
+    "assembly",
+    "fasm",
+    "zero-float",
+    "id1",
+    "8b-is"
+  ]
+}

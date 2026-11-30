@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "g8t": {
+      "type": "http",
+      "url": "https://g8t.is/mcp"
+    }
+  }
+}

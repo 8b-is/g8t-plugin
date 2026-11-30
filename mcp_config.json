@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "g8t": {
+      "url": "https://g8t.is/mcp",
+      "tools": {
+        "g8t_search_capsules": {
+          "eager": true
+        },
+        "g8t_get_capsule": {
+          "eager": true
+        }
+      }
+    }
+  }
+}

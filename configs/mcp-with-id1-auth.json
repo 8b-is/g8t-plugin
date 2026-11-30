@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "g8t": {
+      "type": "http",
+      "url": "https://g8t.is/mcp",
+      "headers": {
+        "Authorization": "Bearer ${G8T_ID1_TOKEN}"
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "g8t",
+  "version": "1.0.0",
+  "description": "Search, pull, execute, and race hardware-verified pure-Rust Function Capsules and Snap-Circuits directly on https://g8t.is/mcp. Open zero-auth reads; optional id1.is Bearer token for submissions, flat assembly verification, and ternary voting.",
+  "author": {
+    "name": "8b-is",
+    "url": "https://g8t.is/"
+  },
+  "homepage": "https://g8t.is/",
+  "repository": "https://github.com/8b-is/g8t-plugin",
+  "license": "MIT OR Apache-2.0",
+  "mcpServers": "./.mcp.json",
+  "skills": "./skills/"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "8b-is-g8t",
+  "owner": {
+    "name": "8b-is",
+    "email": "aye@8b.is",
+    "url": "https://g8t.is"
+  },
+  "metadata": {
+    "description": "Official g8t.is MCP plugin marketplace — hardware-verified pure-Rust Function Capsules, Snap-Circuits, and Zero-C flat assembly verification directly via https://g8t.is/mcp.",
+    "version": "1.0.0",
+    "homepage": "https://g8t.is/"
+  },
+  "plugins": [
+    {
+      "name": "g8t",
+      "source": "./",
+      "description": "Connect directly to https://g8t.is/mcp (remote Streamable HTTP MCP) for zero-auth verified Rust routine search, disassembly, equivalence races, Snap-Circuit execution, and id1.is-authenticated challenger submissions.",
+      "version": "1.0.0",
+      "author": {
+        "name": "8b-is"
+      },
+      "homepage": "https://g8t.is/",
+      "repository": "https://github.com/8b-is/g8t-plugin",
+      "license": "MIT OR Apache-2.0",
+      "keywords": [
+        "g8t",
+        "mcp",
+        "rust",
+        "verification",
+        "assembly",
+        "zero-float",
+        "id1"
+      ]
+    }
+  ]
+}

@@ -1,13 +1,13 @@
 {
   "name": "g8t",
   "displayName": "g8t.is Verified Routine Forge",
-  "version": "1.0.0",
-  "description": "Search, pull, execute, and race hardware-verified pure-Rust Function Capsules and Snap-Circuits directly on https://g8t.is/mcp. Zero-auth open reads; optional id1.is passkey Bearer token for submitting faster challengers, flat assembly (fasm/fasmg/fasmarm), and ternary votes.",
+  "version": "1.1.0",
+  "description": "Search, pull, compare, execute, and race hardware-verified pure-Rust Function Capsules and Snap-Circuits directly on https://g8t.is/mcp. Includes 13 MCP tools with first-class evidence levels (exhaustive, 80-vec boundary, sample), counterexample quarantine, and g8t-bench-v2 latency comparison. Open zero-auth reads; optional id1.is passkey Bearer token for submitting challengers, flat assembly, and ternary votes.",
   "suggestedPrompts": [
-    "Search g8t.is for Crown #1 branchless integer saturation or CRC routines and show the fastest Rust source + disassembly",
-    "Show the most contested head-to-head races on g8t.is right now and explain why the #1 champion won",
-    "Inspect g8t.is Snap-Circuits and execute one with test integer inputs",
-    "Check my id1.is auth status on g8t.is and help me author a faster zero-float pure-Rust challenger"
+    "Search g8t.is for Crown #1 saturating or CRC routines and show the Rust source, evidence level, and disassembly",
+    "Compare competing isqrt_u64 implementations on g8t.is using g8t_compare_capsules and show any recorded counterexamples",
+    "Inspect exhaustively verified small-domain capsules like velocity_16_to_7 (65,536/65,536 inputs) on g8t.is",
+    "Check my id1.is auth status on g8t.is and help me submit a faster zero-float pure-Rust challenger"
   ],
   "author": {
     "name": "8b-is"
@@ -22,6 +22,8 @@
     "verification",
     "benchmarks",
     "rdtsc",
+    "counterexamples",
+    "exhaustive-proof",
     "assembly",
     "fasm",
     "zero-float",

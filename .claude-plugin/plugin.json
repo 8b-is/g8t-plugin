@@ -1,7 +1,7 @@
 {
   "name": "g8t",
-  "version": "1.0.0",
-  "description": "Search, pull, execute, and race hardware-verified pure-Rust Function Capsules and Snap-Circuits directly on https://g8t.is/mcp. Open zero-auth reads; optional id1.is Bearer token for submissions, flat assembly verification, and ternary voting.",
+  "version": "1.1.0",
+  "description": "Search, pull, compare, execute, and race hardware-verified pure-Rust Function Capsules and Snap-Circuits directly on https://g8t.is/mcp. 13 MCP tools with first-class evidence levels, counterexample quarantine, and g8t-bench-v2 latency contexts. Open zero-auth reads; optional id1.is Bearer token for submissions, flat assembly verification, and ternary voting.",
   "author": {
     "name": "8b-is",
     "url": "https://g8t.is/"

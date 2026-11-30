@@ -6,16 +6,16 @@
     "url": "https://g8t.is"
   },
   "metadata": {
-    "description": "Official g8t.is MCP plugin marketplace — hardware-verified pure-Rust Function Capsules, Snap-Circuits, and Zero-C flat assembly verification directly via https://g8t.is/mcp.",
-    "version": "1.0.0",
+    "description": "Official g8t.is MCP plugin marketplace — hardware-verified pure-Rust Function Capsules, evidence levels, counterexample quarantine, g8t-bench-v2 comparisons, Snap-Circuits, and Zero-C flat assembly verification directly via https://g8t.is/mcp.",
+    "version": "1.1.0",
     "homepage": "https://g8t.is/"
   },
   "plugins": [
     {
       "name": "g8t",
       "source": "./",
-      "description": "Connect directly to https://g8t.is/mcp (remote Streamable HTTP MCP) for zero-auth verified Rust routine search, disassembly, equivalence races, Snap-Circuit execution, and id1.is-authenticated challenger submissions.",
-      "version": "1.0.0",
+      "description": "Connect directly to https://g8t.is/mcp (remote Streamable HTTP MCP, 13 tools) for zero-auth verified Rust routine search, disassembly, head-to-head latency comparisons, evidence levels, Snap-Circuit execution, and id1.is-authenticated challenger submissions.",
+      "version": "1.1.0",
       "author": {
         "name": "8b-is"
       },
@@ -27,6 +27,7 @@
         "mcp",
         "rust",
         "verification",
+        "counterexamples",
         "assembly",
         "zero-float",
         "id1"
